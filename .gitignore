@@ -6,4 +6,5 @@
 .DS_Store
 __pycache__/
 *.keras
+!/results/cae.keras
 *.h5
