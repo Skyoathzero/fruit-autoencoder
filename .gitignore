@@ -10,3 +10,5 @@ __pycache__/
 !/results/cae_flip.keras
 *.h5
 !/results/vae.weights.h5
+!/results/conv_vae.weights.h5
+!/results/conv_aug.weights.h5
