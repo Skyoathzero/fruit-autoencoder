@@ -7,4 +7,6 @@
 __pycache__/
 *.keras
 !/results/cae.keras
+!/results/cae_flip.keras
 *.h5
+!/results/vae.weights.h5
