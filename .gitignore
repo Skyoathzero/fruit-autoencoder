@@ -1,0 +1,9 @@
+/dataset/
+/*.docx
+/*.pdf
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+__pycache__/
+*.keras
+*.h5
